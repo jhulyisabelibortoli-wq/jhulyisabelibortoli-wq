@@ -1,16 +1,30 @@
-## Hi there 👋
+## Hii 👋
 
 <!--
-**jhulyisabelibortoli-wq/jhulyisabelibortoli-wq** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+👋 Olá! Seja bem-vindo(a) ao meu perfil!
+🙋‍♂️ Sobre mim
+Nome: Jhuly Isabeli Bortoli
+Curso: Técnico em Informatica
+Instituição: Campus IFC Fraiburgo
 
-Here are some ideas to get you started:
+🎮 Hobbies
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Gosto de: Ouvir música, jogar võlei , assistir filmes e fazer crochẽ.
+
+💻 O que mais gosto no curso
+
+O que mais gosto no curso é aprender coisas novas sobre tecnologia, desenvolver meu raciocínio lógico e descobrir como criar soluções por meio da programação.
+
+🎯 Meu objetivo profissional
+
+Meu objetivo é me tornar um profissional da área de tecnologia, aprimorar meus conhecimentos em programação e trabalhar com desenvolvimento de sistemas e softwares.
+
+🛠️ Tecnologias que estou aprendendo
+
+!Java
+
+!JavaScript
+
+!Python
+
+✨ Estou sempre buscando aprender, evoluir e desenvolver novas habilidades
