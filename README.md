@@ -1,6 +1,4 @@
-## Hii 👋
-
-<!--
+## Hii 👋 <!--
 👋 Olá! Seja bem-vindo(a) ao meu perfil!
 🙋‍♂️ Sobre mim
 Nome: Jhuly Isabeli Bortoli
@@ -28,3 +26,5 @@ Meu objetivo é me tornar um profissional da área de tecnologia, aprimorar meus
 !Python
 
 ✨ Estou sempre buscando aprender, evoluir e desenvolver novas habilidades
+
+
